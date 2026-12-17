@@ -1,0 +1,305 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080b14;
+  color: #f4f6ff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.main {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.navbar {
+  max-width: 1150px;
+  margin: auto;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.logo span:last-child {
+  color: #48a5ff;
+  margin-left: -7px;
+}
+
+.logoIcon {
+  background: #2188ff;
+  color: white;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.navRight {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.lang, .global {
+  color: #d9e4fa;
+  background: #151c2c;
+  border: 1px solid #29344a;
+  border-radius: 9px;
+  padding: 10px 13px;
+}
+
+.lang {
+  cursor: pointer;
+}
+
+.hero {
+  max-width: 850px;
+  margin: 75px auto 100px;
+  padding: 20px;
+  text-align: center;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #253958;
+  color: #69b4ff;
+  background: #101d31;
+  border-radius: 30px;
+  padding: 9px 15px;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.liveDot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #36d69b;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin: 30px 0 18px;
+}
+
+.hero h1 span {
+  color: #459dff;
+}
+
+.subtitle {
+  color: #929db2;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto 35px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #131b2b;
+  border: 1px solid #34415b;
+  border-radius: 15px;
+  padding: 6px 17px;
+  min-height: 65px;
+  text-align: left;
+}
+
+.searchIcon {
+  font-size: 29px;
+  color: #64aaff;
+}
+
+.searchBox input {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: white;
+  font-size: 15px;
+}
+
+.searchBox input::placeholder {
+  color: #77839b;
+}
+
+.searchOptions {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.countryBox {
+  background: #131b2b;
+  border: 1px solid #34415b;
+  border-radius: 12px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.countryBox select {
+  color: white;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  width: 100%;
+  padding: 15px 0;
+}
+
+.countryBox option {
+  background: #131b2b;
+}
+
+.searchButton {
+  background: #238cff;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 0 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.searchButton:hover {
+  background: #0874e8;
+}
+
+.hint {
+  color: #69758b;
+  font-size: 12px;
+  margin-top: 22px;
+}
+
+.features {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px;
+}
+
+.sectionHeading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.sectionHeading span {
+  color: #4b9fff;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.sectionHeading h2 {
+  font-size: 27px;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.featureCard {
+  background: #111827;
+  border: 1px solid #27344b;
+  padding: 25px;
+  border-radius: 17px;
+  transition: .2s;
+}
+
+.featureCard:hover {
+  border-color: #388fff;
+  transform: translateY(-4px);
+}
+
+.featureIcon {
+  font-size: 30px;
+  background: #192943;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+}
+
+.featureCard h3 {
+  font-size: 17px;
+}
+
+.featureCard p {
+  color: #929db2;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.cardLink {
+  color: #60aaff;
+  font-size: 13px;
+}
+
+footer {
+  border-top: 1px solid #202b3e;
+  margin-top: 80px;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+footer .logo {
+  justify-content: center;
+}
+
+footer p, footer small {
+  color: #8490a6;
+  font-size: 13px;
+}
+
+@media(max-width: 650px) {
+  .hero {
+    margin-top: 40px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .searchOptions {
+    flex-direction: column;
+  }
+
+  .searchButton {
+    min-height: 52px;
+  }
+
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .global {
+    display: none;
+  }
+}
